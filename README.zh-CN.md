@@ -209,7 +209,7 @@ MCPs 是让 Agent 通过 Model Context Protocol 调用外部工具的服务。�
 - [imbenrabi/Financial-Modeling-Prep-MCP-Server](https://github.com/imbenrabi/Financial-Modeling-Prep-MCP-Server) - FMP MCP，提供 250+ 工具，覆盖基本面、市场洞察和 ETF。
 - [narumiruna/yfinance-mcp](https://github.com/narumiruna/yfinance-mcp) - 极简 yfinance MCP；获取 Yahoo Finance 数据的轻量选择。
 - [OctagonAI/octagon-mcp-server](https://github.com/OctagonAI/octagon-mcp-server) - 文件 / 财报会议 / 财务 / 股票数据 / 私募交易 / 网络研究；覆盖私募市场交易与 VC 数据。
-- [tradytics/options-flow-mcp-starter](https://github.com/tradytics/options-flow-mcp-starter) - Tradytics 官方 MCP 入门套件与托管服务；覆盖美股期权流、暗池大单、做市商 Gamma、股票永续合约与预测市场。
+- [tradytics/options-flow-mcp-starter](https://github.com/tradytics/options-flow-mcp-starter) - Tradytics 官方 MCP 入门套件与托管服务；覆盖美股期权流、暗池资金流与价格区间、做市商 Gamma、股票永续合约与预测市场。
 - [daniel3303/Equibles](https://github.com/daniel3303/Equibles) - 自部署金融数据中转站；把 SEC / FRED / Yahoo / FINRA / CFTC / CBOE 数据同步到 PostgreSQL，再通过 MCP 给 Agent 查询。
 
 <a id="mcps-brokerage"></a>
